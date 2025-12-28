@@ -1,0 +1,7 @@
+Jan 10 10:01:23 server sshd[123]: Failed password for root from 192.168.1.10
+Jan 10 10:01:25 server sshd[124]: Failed password for root from 192.168.1.10
+Jan 10 10:01:30 server sshd[125]: Failed password for admin from 192.168.1.10
+Jan 10 10:02:10 server sshd[130]: Accepted password for user1 from 192.168.1.15
+Jan 10 10:02:15 server sshd[131]: Failed password for admin from 192.168.1.22
+Jan 10 10:02:18 server sshd[132]: Failed password for admin from 192.168.1.22
+Jan 10 10:02:20 server sshd[133]: Failed password for admin from 192.168.1.22
